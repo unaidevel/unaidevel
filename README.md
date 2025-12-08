@@ -3,13 +3,12 @@
 
 ## 👨🏻‍💻 &nbsp;About Me
 
-👨‍💻  I’m a self-taught Backend Developer with experience building projects using Python, Django, and FastAPI. \
-💡  I like to explore new technologies and develop software solutions and quick hacks.\
-🔧  I’ve worked on projects involving REST APIs, authentication systems, PostgreSQL databases, and deployment.  
-💬  Open to backend roles, freelance gigs, or interesting collaborations.  
-🌍  I value continuous improvement, clear documentation, and teamwork.  
-📚  Always exploring best practices and writing efficient code, especially in Python-based ecosystems.  
-💡  I enjoy designing scalable backend systems and crafting clean, maintainable code.  
+👨‍💻 Self-taught Backend Developer working with Python, Django & FastAPI.
+🔧 Backend at Sploro — improving existing systems like Kronis and building new projects from scratch.
+💡 Curious by nature. I explore new tech, build tools, and automate everything I can.
+📚 Enthusiastic about best practices, clean architecture and efficient Python ecosystems.
+🛠 I thrive designing scalable services, writing maintainable code, and keeping things simple.
+🌍 Growth, clarity in documentation and collaboration are values I don’t compromise on.
 
 
 
@@ -27,7 +26,6 @@
 ![Docker](https://img.shields.io/badge/docker-257bd6?style=for-the-badge&logo=docker&logoColor=white)&nbsp;
 ![PostgreSQL](https://img.shields.io/badge/postgresql-4169e1?style=for-the-badge&logo=postgresql&logoColor=white)&nbsp;
 ![MongoDB](https://img.shields.io/badge/-MongoDB-13aa52?style=for-the-badge&logo=mongodb&logoColor=white)&nbsp;
-![Flask](https://camo.githubusercontent.com/caeca246a36e19149fde4f4bea527bd4b13ef7ed3ed059549d1cde0a5ff4abd8/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f666c61736b2d2532333030302e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d666c61736b266c6f676f436f6c6f723d7768697465)&nbsp;
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)&nbsp;
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)&nbsp;
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)&nbsp;
