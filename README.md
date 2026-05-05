@@ -4,7 +4,6 @@
 ## 👨🏻‍💻 &nbsp;About Me
 
 👨‍💻 Self-taught Backend Developer working with Python, Django & FastAPI.
-🔧 Backend at Sploro — improving existing systems like Kronis and building new projects from scratch.
 💡 Curious by nature. I explore new tech, build tools, and automate everything I can.
 📚 Enthusiastic about best practices, clean architecture and efficient Python ecosystems.
 🛠 I thrive designing scalable services, writing maintainable code, and keeping things simple.
