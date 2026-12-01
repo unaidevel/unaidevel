@@ -3,7 +3,7 @@
 
 ## 👨🏻‍💻 &nbsp;About Me
 
-👨‍💻 Self-taught Backend Developer working with Python, Django & FastAPI.
+👨‍💻 Cloud Engineer working with Amazon Web Services (AWS), with a background in backend development using Python, Django & FastAPI.
 💡 Curious by nature. I explore new tech, build tools, and automate everything I can.
 📚 Enthusiastic about best practices, clean architecture and efficient Python ecosystems.
 🛠 I thrive designing scalable services, writing maintainable code, and keeping things simple.
@@ -19,6 +19,7 @@
 ## 🛠 &nbsp;Tech Stack
 
 
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)&nbsp;
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)&nbsp;
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=green)&nbsp;
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)&nbsp;
